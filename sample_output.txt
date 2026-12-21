@@ -1,0 +1,72 @@
+=======================================================
+       BYTEMART GENERAL STORE
+          INVENTORY MANAGER
+=======================================================
+
+CURRENT INVENTORY
+------------------------------------------------------------------------------------------
+SKU        Product                   Category            Price (PKR)    Stock
+------------------------------------------------------------------------------------------
+BM001      Wireless Mouse            Electronics            1,250.00       12
+BM002      Mechanical Keyboard       Electronics            4,500.00        4
+BM003      USB-C Cable               Accessories              350.00       25
+BM004      Laptop Stand              Accessories            1,800.00        3
+BM005      Notebook A5               Stationery               200.00       30
+BM006      Ballpoint Pen             Stationery                75.00       50
+BM007      Desk Lamp                 Home                   2,200.00        5
+BM008      Water Bottle              Lifestyle                650.00        8
+BM009      Phone Holder              Accessories              450.00        2
+BM010      Power Bank                Electronics            3,200.00        7
+------------------------------------------------------------------------------------------
+
+[1] ADD PRODUCT
+Success: 'Bluetooth Speaker' added to inventory.
+
+[2] UPDATE STOCK
+Success: Stock for 'Wireless Mouse' increased. New stock: 17.
+Success: Stock for 'USB-C Cable' decreased. New stock: 22.
+
+[3] SEARCH PRODUCTS
+
+Search results for 'cable':
+- USB-C Cable | SKU: BM003 | Stock: 22
+
+[4] LOW STOCK REPORT
+
+LOW STOCK REPORT (Threshold: 5)
+-------------------------------------------------------
+Phone Holder              Stock: 2
+Laptop Stand              Stock: 3
+Mechanical Keyboard       Stock: 4
+Desk Lamp                 Stock: 5
+
+[5] INVENTORY VALUATION
+
+Total Inventory Value: PKR 129,600.00
+
+[6] ERROR HANDLING: DUPLICATE SKU
+Error: Product with SKU 'BM001' already exists.
+
+[7] ERROR HANDLING: OVERSOLD PRODUCT
+Error: Insufficient stock for 'Laptop Stand'. Available: 3, Requested: 10.
+
+[8] FINAL INVENTORY
+
+CURRENT INVENTORY
+------------------------------------------------------------------------------------------
+SKU        Product                   Category            Price (PKR)    Stock
+------------------------------------------------------------------------------------------
+BM001      Wireless Mouse            Electronics            1,250.00       17
+BM002      Mechanical Keyboard       Electronics            4,500.00        4
+BM003      USB-C Cable               Accessories              350.00       22
+BM004      Laptop Stand              Accessories            1,800.00        3
+BM005      Notebook A5               Stationery               200.00       30
+BM006      Ballpoint Pen             Stationery                75.00       50
+BM007      Desk Lamp                 Home                   2,200.00        5
+BM008      Water Bottle              Lifestyle                650.00        8
+BM009      Phone Holder              Accessories              450.00        2
+BM010      Power Bank                Electronics            3,200.00        7
+BM011      Bluetooth Speaker         Electronics            2,800.00       10
+------------------------------------------------------------------------------------------
+
+Inventory management demonstration completed.
